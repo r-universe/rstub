@@ -10,10 +10,10 @@
 	url = https://github.com/daqana/dqrng
 [submodule "swephR"]
 	path = swephR
-	url = https://github.com/rstub/swephR
+	url = https://codeberg.org/rstub/swephR
 [submodule "swephRdata"]
 	path = swephRdata
-	url = https://github.com/rstub/swephRdata
+	url = https://codeberg.org/rstub/swephRdata
 [submodule "tikzDevice"]
 	path = tikzDevice
 	url = https://github.com/daqana/tikzDevice
