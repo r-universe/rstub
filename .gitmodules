@@ -14,6 +14,7 @@
 [submodule "swephRdata"]
 	path = swephRdata
 	url = https://codeberg.org/rstub/swephRdata
+	type = data
 [submodule "tikzDevice"]
 	path = tikzDevice
 	url = https://github.com/daqana/tikzDevice
